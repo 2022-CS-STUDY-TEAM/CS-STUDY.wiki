@@ -17,11 +17,14 @@
 </a>
 </p>
 
-
 ## About
 - 기술 면접을 위한 **개발 관련 지식**을 정리하는 저장소입니다.
 - 매주 정한 주제에 대해 각자 **스터디 자료**들을 커밋합니다.
 - 학습 범위에 대하여 모의면접을 진행하며 **질의응답** 형태로 문서화하는 것을 목표로 합니다.
+
+## Repository Rule 
+- **Branch naming convention** : 깃아이디/대주제 ex) dev-choee/OS
+- **Commit convention rule** : [OS] 소주제 ex) [OS] 운영체제 소개 및 구조
 
 ## Index
 - [운영체제](#운영체제)
@@ -31,16 +34,6 @@
 - [알고리즘](#알고리즘)
 - [디자인 패턴](#디자인-패턴)
 - [프로그래밍 언어](#프로그래밍-언어)
-
-### Reference
-- [JaeYeopHan/Interview_Question_for_Beginner](https://github.com/JaeYeopHan/Interview_Question_for_Beginner)
-- [gyoogle/tech-interview-for-developer](https://github.com/gyoogle/tech-interview-for-developer)
-- [WeareSoft/tech-interview](https://github.com/WeareSoft/tech-interview)
-- [jobhope/TechnicalNote](https://github.com/jobhope/TechnicalNote)
-
-### Repository Rule 
-- **Branch naming convention** : 깃아이디/대주제_ex) dev-choee/OS_
-- **Commit convention rule** : [OS] 소주제 날짜_ex) [OS] 운영체제 소개 및 구조 22.11.16_ 
 
 ## Operating System (운영체제) [🔝](#Index)
 - 프로세스와 스레드
@@ -108,3 +101,10 @@
 ## 프로그래밍 언어 [🔝](#Index)
 - Java
 - C++
+
+### Reference
+- [JaeYeopHan/Interview_Question_for_Beginner](https://github.com/JaeYeopHan/Interview_Question_for_Beginner)
+- [gyoogle/tech-interview-for-developer](https://github.com/gyoogle/tech-interview-for-developer)
+- [WeareSoft/tech-interview](https://github.com/WeareSoft/tech-interview)
+- [devham76/tech-interview-study](https://github.com/devham76/tech-interview-study)
+- [jobhope/TechnicalNote](https://github.com/jobhope/TechnicalNote)
