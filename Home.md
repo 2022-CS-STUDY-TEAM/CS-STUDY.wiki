@@ -1,0 +1,110 @@
+# Study for Computer Science Technical Interview
+> Since 2022.19.16
+
+### Collaborator
+<p>
+<a href="https://github.com/ng-lee">
+  <img src="https://github.com/ng-lee.png" width="150">
+</a>
+<a href="https://github.com/dev-choee">
+  <img src="https://github.com/dev-choee.png" width="150">
+</a>
+<a href="https://github.com/seoyoon130">
+  <img src="https://github.com/seoyoon130.png" width="150">
+</a>
+<a href="https://github.com/SeungJun">
+  <img src="https://github.com/SeungJun.png" width="150">
+</a>
+</p>
+
+
+## About
+- 기술 면접을 위한 **개발 관련 지식**을 정리하는 저장소입니다.
+- 매주 정한 주제에 대해 각자 **스터디 자료**들을 커밋합니다.
+- 학습 범위에 대하여 모의면접을 진행하며 **질의응답** 형태로 문서화하는 것을 목표로 합니다.
+
+## Index
+- [운영체제](#운영체제)
+- [네트워크](#네트워크)
+- [데이터베이스](#데이터베이스)
+- [자료구조](#자료구조)
+- [알고리즘](#알고리즘)
+- [디자인 패턴](#디자인-패턴)
+- [프로그래밍 언어](#프로그래밍-언어)
+
+### Reference
+- [JaeYeopHan/Interview_Question_for_Beginner](https://github.com/JaeYeopHan/Interview_Question_for_Beginner)
+- [gyoogle/tech-interview-for-developer](https://github.com/gyoogle/tech-interview-for-developer)
+- [WeareSoft/tech-interview](https://github.com/WeareSoft/tech-interview)
+- [jobhope/TechnicalNote](https://github.com/jobhope/TechnicalNote)
+
+### Repository Rule 
+- **Branch naming convention** : 깃아이디/대주제_ex) dev-choee/OS_
+- **Commit convention rule** : [OS] 소주제 날짜_ex) [OS] 운영체제 소개 및 구조 22.11.16_ 
+
+## Operating System (운영체제) [🔝](#Index)
+- 프로세스와 스레드
+- 멀티 프로세스와 멀티 스레드
+- 프로세스 스케줄링
+- CPU 스케줄링
+- 동기와 비동기의 차이
+- 프로세스 동기화
+- 메모리 관리 전략
+- 가상 메모리
+- 캐시
+
+## Network (네트워크) [🔝](#Index)
+- OSI 7 계층
+- TCP 3-way-handshake & 4-way-handshake
+- TCP 와 UDP
+- HTTP 요청 방식 - GET, POST
+- HTTP 와 HTTPS
+- DNS round robin 방식
+- 웹 통신의 큰 흐름
+
+## Database (데이터베이스) [🔝](#Index)
+- 데이터베이스
+- 정규화
+- Index
+- Transaction
+- NoSQL
+
+## 자료 구조 [🔝](#Index)
+- Array
+- Linked List
+- Stack
+- Queue
+- Tree
+- Binary Tree
+- Graph
+- Deque
+- Heap & Priority Queue
+- Indexed Tree (Segment Tree)
+- Trie
+
+## 알고리즘 [🔝](#Index)
+- 시간복잡도와 공간복잡도
+- 완전 탐색 알고리즘 (Brute Force)
+  - DFS와 BFS
+  - 순열, 조합, 부분집합
+- 백트래킹 (Backtracking)
+- 분할 정복법 (Divide and Conquer)
+- 탐욕 알고리즘 (Greedy)
+- 동적 계획법 (Dynamic Programming)
+- 정렬 알고리즘
+- 그래프
+  - 최단 경로 알고리즘
+  - Union Find & Kruskal
+- 두 포인터 (two-pointer)
+- 문자열 처리 알고리즘
+  - KMP 알고리즘
+
+## 디자인 패턴 [🔝](#Index)
+- 디자인 패턴의 개념과 종류
+- Singleton 패턴
+- Factory 패턴
+- MVC 패턴
+
+## 프로그래밍 언어 [🔝](#Index)
+- Java
+- C++
