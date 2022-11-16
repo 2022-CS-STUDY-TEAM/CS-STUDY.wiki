@@ -23,10 +23,13 @@
 - 학습 범위에 대하여 모의면접을 진행하며 **질의응답** 형태로 문서화하는 것을 목표로 합니다.
 
 ## Repository Rule 
-- **Branch naming convention** : 깃아이디/대주제 ex) dev-choee/OS
-- **Commit convention rule** : [OS] 소주제 ex) [OS] 운영체제 소개 및 구조
+- **Branch naming convention** : 깃아이디/대주제 ex) dev-choee/운영체제
+- **Commit message convention** : [대주제] 소주제 ex) [운영체제] 운영체제 개요
+- **Pull requests convention**: [대주제][깃아이디] 소주제
+- **dir naming convention**: 대주제 ex) 운영체제
+- **File naming convention**: yy-mm-dd-소주제 ex) 22-11-16-운영체제 개요
 
-## Index
+## 목차
 - [운영체제](#운영체제)
 - [네트워크](#네트워크)
 - [데이터베이스](#데이터베이스)
@@ -35,7 +38,7 @@
 - [디자인 패턴](#디자인-패턴)
 - [프로그래밍 언어](#프로그래밍-언어)
 
-## Operating System (운영체제) [🔝](#Index)
+## 운영체제 [🔝](#Index)
 - 프로세스와 스레드
 - 멀티 프로세스와 멀티 스레드
 - 프로세스 스케줄링
@@ -46,7 +49,7 @@
 - 가상 메모리
 - 캐시
 
-## Network (네트워크) [🔝](#Index)
+## 네트워크 [🔝](#Index)
 - OSI 7 계층
 - TCP 3-way-handshake & 4-way-handshake
 - TCP 와 UDP
@@ -55,7 +58,7 @@
 - DNS round robin 방식
 - 웹 통신의 큰 흐름
 
-## Database (데이터베이스) [🔝](#Index)
+## 데이터베이스 [🔝](#Index)
 - 데이터베이스
 - 정규화
 - Index
