@@ -4,16 +4,16 @@
 ### Collaborator
 <p>
 <a href="https://github.com/ng-lee">
-  <img src="https://github.com/ng-lee.png" width="150">
+  <img src="https://github.com/ng-lee.png" width="100">
 </a>
 <a href="https://github.com/dev-choee">
-  <img src="https://github.com/dev-choee.png" width="150">
+  <img src="https://github.com/dev-choee.png" width="100">
 </a>
 <a href="https://github.com/seoyoon130">
-  <img src="https://github.com/seoyoon130.png" width="150">
+  <img src="https://github.com/seoyoon130.png" width="100">
 </a>
 <a href="https://github.com/SeungJun">
-  <img src="https://github.com/SeungJun.png" width="150">
+  <img src="https://github.com/SeungJun.png" width="100">
 </a>
 </p>
 
