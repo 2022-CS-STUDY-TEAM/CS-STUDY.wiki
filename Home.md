@@ -29,16 +29,7 @@
 - **dir naming convention**: 대주제 ex) 운영체제
 - **File naming convention**: yy-mm-dd-소주제 ex) 22-11-16-운영체제 개요
 
-## 목차
-- [운영체제](#운영체제)
-- [네트워크](#네트워크)
-- [데이터베이스](#데이터베이스)
-- [자료구조](#자료구조)
-- [알고리즘](#알고리즘)
-- [디자인 패턴](#디자인-패턴)
-- [프로그래밍 언어](#프로그래밍-언어)
-
-## 운영체제 [🔝](#Index)
+## Operating System (운영체제) [🔝](#about)
 - 프로세스와 스레드
 - 멀티 프로세스와 멀티 스레드
 - 프로세스 스케줄링
@@ -49,7 +40,7 @@
 - 가상 메모리
 - 캐시
 
-## 네트워크 [🔝](#Index)
+## 네트워크 [🔝](#about)
 - OSI 7 계층
 - TCP 3-way-handshake & 4-way-handshake
 - TCP 와 UDP
@@ -58,14 +49,14 @@
 - DNS round robin 방식
 - 웹 통신의 큰 흐름
 
-## 데이터베이스 [🔝](#Index)
+## Database (데이터베이스) [🔝](#about)
 - 데이터베이스
 - 정규화
 - Index
 - Transaction
 - NoSQL
 
-## 자료 구조 [🔝](#Index)
+## Data Structure (자료구조) [🔝](#about)
 - Array
 - Linked List
 - Stack
@@ -78,7 +69,7 @@
 - Indexed Tree (Segment Tree)
 - Trie
 
-## 알고리즘 [🔝](#Index)
+## Algorithm (알고리즘) [🔝](#about)
 - 시간복잡도와 공간복잡도
 - 완전 탐색 알고리즘 (Brute Force)
   - DFS와 BFS
@@ -95,13 +86,13 @@
 - 문자열 처리 알고리즘
   - KMP 알고리즘
 
-## 디자인 패턴 [🔝](#Index)
+## Design Pattern (디자인 패턴) [🔝](#about)
 - 디자인 패턴의 개념과 종류
 - Singleton 패턴
 - Factory 패턴
 - MVC 패턴
 
-## 프로그래밍 언어 [🔝](#Index)
+## Programming Language [🔝](#about)
 - Java
 - C++
 
@@ -110,4 +101,5 @@
 - [gyoogle/tech-interview-for-developer](https://github.com/gyoogle/tech-interview-for-developer)
 - [WeareSoft/tech-interview](https://github.com/WeareSoft/tech-interview)
 - [devham76/tech-interview-study](https://github.com/devham76/tech-interview-study)
+- [Seogeurim/CS-study](https://github.com/Seogeurim/CS-study)
 - [jobhope/TechnicalNote](https://github.com/jobhope/TechnicalNote)
